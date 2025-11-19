@@ -61,6 +61,10 @@ php artisan serve
 -   Refresh: `POST /api/v1/refresh`
 -   Logout: `POST /api/v1/logout`
 
+## Api Documentation
+
+Api: http://127.0.0.1:8000/api/documentation
+
 ## 👤 Developer Info
 
 Name: Md. Tanbeer Hasan\
